@@ -1,5 +1,6 @@
 # WW 29 (July)
 - [x] Understand nuScenes dataset
+- [x] Short meeting with Santosh [Meeting Notes](TODO)
 
 # WW 30 (July)
 - [ ] Understand nuScenes dataset
