@@ -1,4 +1,6 @@
-# MoM #3 | 28-July-2023
+# MSc. Santosh
+
+## MoM #3 | 28-July-2023
 
 - After understanding the dataset, start implementing one fusion method
 - Make the training pipeline ready
