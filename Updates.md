@@ -11,9 +11,9 @@
 - [ ] Implement one fusion method with the nuScenes dataset (Pt.1/2)
 - [ ] Put on training on the cluster (Pt.1/2)
 
-# WW 32
+# WW 32 (August)
 - [ ] Implement one fusion method with the nuScenes dataset (Pt.2/2)
 - [ ] Put on training on the cluster (Pt.2/2)
 
-# WW 33
+# WW 33 (August)
 - [ ] Setup a meeting and discuss the results, challenges, and upcoming tasks
