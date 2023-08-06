@@ -1,4 +1,4 @@
-# WW 29 (July)
+# WW 29 (July) | Remaining Time : ![](https://geps.dev/progress/53)
 - [x] Understand nuScenes dataset
 - [x] Short meeting with Santosh [Meeting Notes](TODO)
 
