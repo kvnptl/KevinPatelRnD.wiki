@@ -12,19 +12,29 @@
 # WW 32 (August) | ![](https://progress-bar.dev/43?title=Remaining-Time)
 - [x] Read one survey paper to get a better understanding of Radar data processing
 - [ ] Implement one fusion method with the nuScenes dataset (Pt.1/2)
-- [ ] Put on training on the cluster (Pt.1/2)
+- [ ] Facing a lot of issues with dataset and project building
 
 # WW 33 (August) | ![](https://progress-bar.dev/40?title=Remaining-Time)
 - [x] Shortlisted fusion methods and datasets based on applicability on adverse weather 
-- [ ] Implement one fusion method with the nuScenes dataset (Pt.1/2)
-- [ ] Put on training on the cluster (Pt.1/2)
-- [ ] Implement one fusion method with the nuScenes dataset (Pt.2/2)
-- [ ] Put on training on the cluster (Pt.2/2)
-- [ ] Setup a meeting and discuss the results, challenges, and upcoming tasks
+- [x] Working project building issues
 
 # WW 34 (August) | ![](https://progress-bar.dev/37?title=Remaining-Time)
-- [ ] Implement SAF-FCOS fusion method with the nuScenes dataset (Pt.1/2)
-- [ ] Put on training on the cluster (Pt.1/2)
-- [ ] Implement one fusion method with the nuScenes dataset (Pt.2/2)
-- [ ] Put on training on the cluster (Pt.2/2)
-- [ ] Setup a meeting and discuss the results, challenges, and upcoming tasks
+- [x] Implement SAF-FCOS fusion method with the nuScenes dataset (Pt.1/2)
+- [x] Working on issues in the data preparation part
+- [x] Working project building issues 
+
+# WW 35 (August) | ![](https://progress-bar.dev/37?title=Remaining-Time)
+- [x] Implement SAF-FCOS fusion method with the nuScenes dataset (Pt.1/2)
+- [x] Resolving issues in the data preparation part 
+- [x] Put on training on the cluster (Pt.1/3)
+- [x] Implement one fusion method with the nuScenes dataset (Pt.2/2)
+- [ ] Put on training on the cluster (Pt.2/3)
+
+# WW 36 (August) | ![](https://progress-bar.dev/37?title=Remaining-Time)
+- [ ] Put on training on the cluster (Pt.3/3)
+- [ ] Exams
+
+# WW 36 (August) | ![](https://progress-bar.dev/37?title=Remaining-Time)
+- [ ] Put on training on the cluster (Pt.3/3)
+- [ ] Setup meeting with Santosh
+
