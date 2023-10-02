@@ -45,11 +45,36 @@
 
 # WW 40 (October) | ![](https://progress-bar.dev/19?title=Remaining-Time)
 - [x] Back to Basics | Implemented custom 2D object detector [LINK](https://github.com/kvnptl/object_detection/tree/main/custom_object_detector)
-
-# WW 41 (October) | ![](https://progress-bar.dev/16?title=Remaining-Time)
 - [ ] Back to Basics | Implement Point Cloud based object classification
 - [ ] Rerun SAF-FCOS model
+
+# WW 41 (October) | ![](https://progress-bar.dev/16?title=Remaining-Time)
 - [ ] Analysis of the SAF-FOCS model
+- [ ] Replicate HRFuser model - [Code Link](https://github.com/timbroed/HRFuser)
+- [ ] Train HRFuser on DENSE dataset
+- [ ] Train HRFuser on nuScenes dataset
 
 # WW 42 (October) | ![](https://progress-bar.dev/13?title=Remaining-Time)
-- [ ] Replicate HRFuser model - [Code Link](https://github.com/timbroed/HRFuser)
+- [ ] Meeting with Prof. Houben
+- [ ] Train SAF-FCOS on DENSE dataset
+- [ ] Compare SAF-FCOS and HRFuser
+- [ ] Detail analysis of results
+
+# WW 43 (October) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] Compare tightly coupled vs. simple fusion models
+- [ ] Check how to convert a model from 3D object detection to 2D object detection
+
+# WW 44 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] RUN MORE EXPERIMENTS
+
+# WW 45 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] Report writing
+
+# WW 46 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] Report writing | Draft 1
+
+# WW 47 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] Report writing and review | Draft 2
+
+# WW 48 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] Report writing and review
