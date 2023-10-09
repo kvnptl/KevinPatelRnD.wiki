@@ -45,8 +45,11 @@
 
 # WW 40 (October) | ![](https://progress-bar.dev/19?title=Remaining-Time)
 - [x] Back to Basics | Implemented custom 2D object detector [LINK](https://github.com/kvnptl/object_detection/tree/main/custom_object_detector)
-- [ ] Back to Basics | Implement Point Cloud based object classification
-- [ ] Rerun SAF-FCOS model
+- [x] Back to Basics | Implement Point Cloud-based object classification (PointNet)
+- [x] Learned FCOS
+- [x] Learned Focal loss, types of IoU loss (GIoU, DIoU, CIoU)
+- [x] Understand the architecture of SAF-FCOS
+- [x] Test results on the SAF-FCOS model
 
 # WW 41 (October) | ![](https://progress-bar.dev/16?title=Remaining-Time)
 - [ ] Analysis of the SAF-FOCS model
