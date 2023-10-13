@@ -28,7 +28,6 @@
 - [x] Resolving issues in the data preparation part 
 - [x] Put on training on the cluster (Pt.1/3)
 - [x] Implement one fusion method with the nuScenes dataset (Pt.2/2)
-- [ ] Put on training on the cluster (Pt.2/3)
 
 # WW 36 (September) | ![](https://progress-bar.dev/31?title=Remaining-Time)
 - [x] Exams
@@ -52,20 +51,28 @@
 - [x] Test results on the SAF-FCOS model
 
 # WW 41 (October) | ![](https://progress-bar.dev/16?title=Remaining-Time)
-- [ ] Analysis of the SAF-FOCS model
+- [x] Analysis of the SAF-FOCS model
+- [x] Read the HRFuser paper and understand the architecture well
 - [ ] Replicate HRFuser model - [Code Link](https://github.com/timbroed/HRFuser)
-- [ ] Train HRFuser on DENSE dataset
-- [ ] Train HRFuser on nuScenes dataset
+- [ ] Train HRFuser on the DENSE dataset
+- [ ] Train HRFuser on the nuScenes dataset
+- [ ] (if time permits) train a very basic baseline method with CR(L) based object detection - e.g. FasterRCNN
 
 # WW 42 (October) | ![](https://progress-bar.dev/13?title=Remaining-Time)
-- [ ] Meeting with Prof. Houben
-- [ ] Train SAF-FCOS on DENSE dataset
-- [ ] Compare SAF-FCOS and HRFuser
+- [ ] **Meeting with Prof. Houben**
+- [ ] Is it possible to *fuse* Lidar information to the SAF-FCOS model?
+- [ ] Train Camera+Radar SAF-FCOS on DENSE dataset
+- [ ] Compare SAF-FCOS and HRFuser results and architecture
 - [ ] Detail analysis of results
 
 # WW 43 (October) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] **Submit a very first report draft for review**
 - [ ] Compare tightly coupled vs. simple fusion models
-- [ ] Check how to convert a model from 3D object detection to 2D object detection
+- [ ] Check how to convert a model from 3D object detection to 2D object detection **(Update: HRFuser is doing 3D->2D)**
+- [ ] (if time permits) Read HVDet paper
+- [ ] (if time permits) Train HVDet model
+- [ ] (if time permits) Read MT-DETR paper
+- [ ] (if time permits) Train MT-DETR model
 
 # WW 44 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
 - [ ] RUN MORE EXPERIMENTS
