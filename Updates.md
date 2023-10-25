@@ -53,29 +53,34 @@
 # WW 41 (October) | ![](https://progress-bar.dev/16?title=Remaining-Time)
 - [x] Analysis of the SAF-FOCS model
 - [x] Read the HRFuser paper and understand the architecture well
+- [x] (if time permits) Read MT-DETR paper
 - [ ] Replicate HRFuser model - [Code Link](https://github.com/timbroed/HRFuser)
 - [ ] Train HRFuser on the DENSE dataset
 - [ ] Train HRFuser on the nuScenes dataset
 - [ ] (if time permits) train a very basic baseline method with CR(L) based object detection - e.g. FasterRCNN
 
 # WW 42 (October) | ![](https://progress-bar.dev/13?title=Remaining-Time)
-- [ ] **Meeting with Prof. Houben**
+- [x] **Meeting with Prof. Houben**
+- [x] Replicate HRFuser model - [Code Link](https://github.com/timbroed/HRFuser)
+- [x] Train HRFuser on the DENSE dataset
+- [x] Train HRFuser on the nuScenes dataset
 - [ ] Is it possible to *fuse* Lidar information to the SAF-FCOS model?
 - [ ] Train Camera+Radar SAF-FCOS on DENSE dataset
 - [ ] Compare SAF-FCOS and HRFuser results and architecture
-- [ ] Detail analysis of results
+- [x] Detail analysis of results
 
 # WW 43 (October) | ![](https://progress-bar.dev/13?title=Remaining-Time)
 - [ ] **Submit a very first report draft for review**
 - [ ] Compare tightly coupled vs. simple fusion models
 - [ ] Check how to convert a model from 3D object detection to 2D object detection **(Update: HRFuser is doing 3D->2D)**
-- [ ] (if time permits) Read HVDet paper
-- [ ] (if time permits) Train HVDet model
-- [ ] (if time permits) Read MT-DETR paper
 - [ ] (if time permits) Train MT-DETR model
+- [ ] (if time permits) train a very basic baseline method with CR(L) based object detection - e.g. FasterRCNN
+- [ ] Train Camera+Radar SAF-FCOS on DENSE dataset
+- [ ] Compare SAF-FCOS and HRFuser results and architecture
 
 # WW 44 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
 - [ ] RUN MORE EXPERIMENTS
+- [ ] Is it possible to *fuse* Lidar information to the SAF-FCOS model?
 
 # WW 45 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
 - [ ] Report writing
