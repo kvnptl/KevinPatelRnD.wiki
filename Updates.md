@@ -73,14 +73,22 @@
 - [ ] **Submit a very first report draft for review**
 - [ ] Compare tightly coupled vs. simple fusion models
 - [ ] Check how to convert a model from 3D object detection to 2D object detection **(Update: HRFuser is doing 3D->2D)**
-- [ ] (if time permits) Train MT-DETR model
+   - Not required
+- [x] (if time permits) Train MT-DETR model
 - [ ] (if time permits) train a very basic baseline method with CR(L) based object detection - e.g. FasterRCNN
 - [ ] Train Camera+Radar SAF-FCOS on DENSE dataset
 - [ ] Compare SAF-FCOS and HRFuser results and architecture
+   - Not directly comparable because both are using different numbers of classes (Have to ask Santosh)
 
 # WW 44 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
+- [ ] **Submit a very first report draft for review**
+- [ ] Compare tightly coupled vs. simple fusion models
 - [ ] RUN MORE EXPERIMENTS
 - [ ] Is it possible to *fuse* Lidar information to the SAF-FCOS model?
+- [ ] (if time permits) train a very basic baseline method with CR(L) based object detection - e.g. FasterRCNN
+- [ ] Train Camera+Radar SAF-FCOS on DENSE dataset
+- [ ] Compare SAF-FCOS and HRFuser results and architecture
+   - Not directly comparable because both are using different numbers of classes (Have to ask Santosh)
 
 # WW 45 (November) | ![](https://progress-bar.dev/13?title=Remaining-Time)
 - [ ] Report writing
